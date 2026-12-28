@@ -55,7 +55,7 @@ Test set: 240 RAVDESS clips from unseen speakers.
 
 | Accuracy | Macro-F1 | UAR |
 |---|---|---|
-| 71% | 0.71 | 0.72 |
+| 75% | 0.75 | 0.75 |
 
 Happy and sad are the hardest classes.
 
