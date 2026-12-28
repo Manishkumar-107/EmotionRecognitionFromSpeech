@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Speech%20Emotion%20AI&fontSize=42&animation=fadeIn" width="100%" alt="Speech Emotion AI"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Emotion+Recognition+from+Speech;CNN+%2B+BiLSTM+%2B+Attention;CodeAlpha+ML+Internship+Task+2" alt="Animated title"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Emotion+Recognition+from+Speech;CNN+%2B+BiLSTM+%2B+Attention" alt="Animated title"/>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_APP_LINK)
 
